@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>805</width>
+    <height>609</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+/* ===== TŁO ===== */
+QMainWindow {
+    background-color: #1e1e1e;
+}
+
+/* ===== LABELKI ===== */
+QLabel {
+    color: #f1f1f1;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+/* ===== POLA TEKSTOWE ===== */
+QTextEdit {
+    background-color: #2a2a2a;
+    color: #ffffff;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 8px;
+    font-size: 13px;
+}
+
+/* ===== SPINBOX ===== */
+QSpinBox {
+    background-color: #2a2a2a;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 3px;
+}
+
+/* ===== COMBOBOX ===== */
+QComboBox {
+    background-color: #2a2a2a;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 4px;
+}
+
+/* lista rozwijana */
+QComboBox QAbstractItemView {
+    background-color: #2a2a2a;
+    color: white;
+    selection-background-color: #c98f5d;
+}
+
+/* ===== CHECKBOX ===== */
+QCheckBox {
+    color: white;
+}
+
+/* ===== PRZYCISKI ===== */
+QPushButton {
+    background-color: #c98f5d;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* hover */
+QPushButton:hover {
+    background-color: #b77b49;
+}
+
+/* kliknięcie */
+QPushButton:pressed {
+    background-color: #9f6537;
+}
+
+/* disabled */
+QPushButton:disabled {
+    background-color: #444;
+    color: #888;
+}
+
+/* ===== SCROLLBAR (ładniejszy) ===== */
+QScrollBar:vertical {
+    border: none;
+    background: #2a2a2a;
+    width: 8px;
+}
+
+QScrollBar::handle:vertical {
+    background: #c98f5d;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #b77b49;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+}
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QWidget" name="layoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>791</width>
+      <height>561</height>
+     </rect>
+    </property>
+    <layout class="QGridLayout" name="gridLayout" rowstretch="0,0,0,0,0,0,0">
+     <item row="3" column="2" rowspan="3">
+      <widget class="QPushButton" name="generateButton">
+       <property name="text">
+        <string>Generuj przepis</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="2">
+      <widget class="QLabel" name="label_4">
+       <property name="text">
+        <string>Wynik:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="2">
+      <widget class="QTextEdit" name="resultTextEdit"/>
+     </item>
+     <item row="3" column="1">
+      <widget class="QLabel" name="label_2">
+       <property name="text">
+        <string>Liczba Porcji</string>
+       </property>
+      </widget>
+     </item>
+     <item row="5" column="0">
+      <widget class="QComboBox" name="dishTypeComboBox">
+       <item>
+        <property name="text">
+         <string>Śniadanie</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Obiad</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Kolacja</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Deser</string>
+        </property>
+       </item>
+      </widget>
+     </item>
+     <item row="1" column="0" colspan="2">
+      <widget class="QTextEdit" name="ingredientsTextEdit"/>
+     </item>
+     <item row="5" column="1">
+      <widget class="QCheckBox" name="vegetarianCheckBox">
+       <property name="text">
+        <string>Wegetariańskie</string>
+       </property>
+      </widget>
+     </item>
+     <item row="3" column="0">
+      <widget class="QSpinBox" name="servingsSpinBox">
+       <property name="minimum">
+        <number>1</number>
+       </property>
+       <property name="maximum">
+        <number>20</number>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="0" colspan="2">
+      <widget class="QLabel" name="label_3">
+       <property name="text">
+        <string>Typ Dania</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="0" colspan="2">
+      <widget class="QLabel" name="label">
+       <property name="text">
+        <string>Składniki</string>
+       </property>
+      </widget>
+     </item>
+     <item row="6" column="2">
+      <widget class="QPushButton" name="generateAnotherButton">
+       <property name="text">
+        <string>Generuj inny przepis</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>805</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuAICookingAssistant">
+    <property name="title">
+     <string>AICookingAssistant</string>
+    </property>
+   </widget>
+   <addaction name="menuAICookingAssistant"/>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
